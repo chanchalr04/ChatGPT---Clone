@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<!-- coding by ----CHANCHAL RAIKWAR------ -->
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>ChatGPT Clone | CR</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts Link For Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-container">
+        <div class="logo">CR</div>
+        <div>
+          <div class="logo-text">ChatGPT Clone</div>
+          <div class="tagline">By Chanchal Raikwar</div>
+        </div>
+      </div>
+      <div class="header-controls">
+        <button class="control-btn" id="new-chat-btn" title="New Chat">
+          <span class="material-symbols-rounded">add</span>
+        </button>
+        <button class="control-btn" id="header-theme-btn" title="Toggle Theme">
+          <span class="material-symbols-rounded">light_mode</span>
+        </button>
+      </div>
+    </header>
+    
+    <!-- Chats container -->
+    <div class="chat-container" id="chat-container">
+      <!-- Welcome message -->
+      <div class="welcome-section" id="welcome-section">
+        <h1 class="welcome-title">Hello, I'm ChatGPT</h1>
+        <p class="welcome-subtitle">I'm an AI assistant that can help with a wide range of tasks, from answering questions to creative writing.</p>
+        <div class="capabilities-grid">
+          <div class="capability-card">
+            <div class="capability-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="capability-title">Examples</div>
+            <div class="capability-desc">"Explain quantum computing in simple terms"</div>
+          </div>
+          <div class="capability-card">
+            <div class="capability-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <div class="capability-title">Capabilities</div>
+            <div class="capability-desc">Remembers what user said earlier in the conversation</div>
+          </div>
+          <div class="capability-card">
+            <div class="capability-icon">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <div class="capability-title">Limitations</div>
+            <div class="capability-desc">May occasionally generate incorrect information</div>
+          </div>
+        </div>
+        
+        <!-- Predefined Messages -->
+        <div class="predefined-messages">
+          <h3>Try asking me:</h3>
+          <div class="message-buttons">
+            <button class="predefined-btn" data-message="Hello! How are you?">Hello! How are you?</button>
+            <button class="predefined-btn" data-message="Tell me a story">Tell me a story</button>
+            <button class="predefined-btn" data-message="Help me learn Python programming">Help me learn Python</button>
+            <button class="predefined-btn" data-message="What's the weather like today?">What's the weather?</button>
+            <button class="predefined-btn" data-message="Tell me a joke">Tell me a joke</button>
+            <button class="predefined-btn" data-message="What is artificial intelligence?">What is AI?</button>
+            <button class="predefined-btn" data-message="Explain machine learning in simple terms">Explain ML</button>
+            <button class="predefined-btn" data-message="How to make tea?">How to make tea?</button>
+            <button class="predefined-btn" data-message="Write a poem about technology">Write a poem</button>
+            <button class="predefined-btn" data-message="What are the benefits of exercise?">Benefits of exercise</button>
+            <button class="predefined-btn" data-message="Create a study schedule for exams">Create study schedule</button>
+            <button class="predefined-btn" data-message="Explain blockchain technology">Explain blockchain</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Typing container -->
+    <div class="typing-container">
+      <div class="typing-content">
+        <div class="typing-textarea">
+          <textarea id="chat-input" spellcheck="false" placeholder="Message ChatGPT..." rows="1" required></textarea>
+          <span id="send-btn" class="material-symbols-rounded">send</span>
+        </div>
+        <div class="typing-controls">
+          <span id="theme-btn" class="material-symbols-rounded">light_mode</span>
+          <span id="delete-btn" class="material-symbols-rounded">delete</span>
+          <span id="mic-btn" class="material-symbols-rounded">mic</span>
+          <span id="emoji-btn" class="material-symbols-rounded">mood</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      ChatGPT Clone by CR
+
+    <script src="script.js"></script>
+  </body>
+</html>
