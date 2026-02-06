@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clean Architecture Starter</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Clean Architecture Starter</h1>
+        <p>Register and log in to access your profile.</p>
+      </header>
+
+      <section class="card">
+        <h2>Create account</h2>
+        <form id="register-form">
+          <label>
+            Name
+            <input name="name" type="text" required minlength="2" />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required minlength="8" />
+          </label>
+          <button type="submit">Register</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Login</h2>
+        <form id="login-form">
+          <label>
+            Email
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required minlength="8" />
+          </label>
+          <button type="submit">Log in</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Profile</h2>
+        <button id="load-profile">Load Profile</button>
+        <pre id="profile-output">Not loaded</pre>
+      </section>
+
+      <section class="status" id="status"></section>
+    </main>
+
+    <script src="./src/app.js"></script>
+  </body>
+</html>
